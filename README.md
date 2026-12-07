@@ -50,7 +50,7 @@ The following requirements are needed by this module:
 
 - <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.11)
 
-- <a name="requirement_kubernetes"></a> [kubernetes](#requirement\_kubernetes) (~> 3.0)
+- <a name="requirement_kubernetes"></a> [kubernetes](#requirement\_kubernetes) (3.2.1)
 
 ## Providers
 
@@ -412,8 +412,8 @@ Description: True when this run is on-demand only, i.e. it will never fire itsel
 
 The following resources are used by this module:
 
-- [kubernetes_config_map_v1.this](https://registry.terraform.io/providers/hashicorp/kubernetes/latest/docs/resources/config_map_v1) (resource)
-- [kubernetes_cron_job_v1.this](https://registry.terraform.io/providers/hashicorp/kubernetes/latest/docs/resources/cron_job_v1) (resource)
+- [kubernetes_config_map_v1.this](https://registry.terraform.io/providers/hashicorp/kubernetes/3.2.1/docs/resources/config_map_v1) (resource)
+- [kubernetes_cron_job_v1.this](https://registry.terraform.io/providers/hashicorp/kubernetes/3.2.1/docs/resources/cron_job_v1) (resource)
 
 ## Design notes
 
